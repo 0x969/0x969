@@ -1,7 +1,7 @@
 <br>
 <a href="#">
     <a href="#"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=FFFFFF&section=header"/>
-    <a href="#"><img width="100%" src="https://readme-typing-svg.herokuapp.com?font=SUSE&size=30&pause=2000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=1000&height=60&lines=I+always+come+back..."/>
+    <a href="#"><img width="100%" src="https://readme-typing-svg.herokuapp.com?font=SUSE&size=30&pause=2000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=1000&height=60&lines=7+11+22+33+..."/>
 </a>
 
 <br><br><br>
@@ -10,7 +10,7 @@
 > neofetch
 ```
 
-<a href="#"><img align="left" src="https://i.imgur.com/tz3k8Tq.jpeg" width="171"/>
+<a href="#"><img align="left" src="https://i.imgur.com/tz3k8Tq.jpeg" width="167"/>
 
 
 ```lua
