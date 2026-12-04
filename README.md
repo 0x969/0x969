@@ -10,7 +10,7 @@
 > DRLY
 ```
 
-<a href="#"><img align="left" src="https://i.imgur.com/DEjUZfV.jpeg" width="159"/>
+<a href="#"><img align="left" src="https://i.imgur.com/DEjUZfV.jpeg" width="157"/>
 
 
 ```lua
