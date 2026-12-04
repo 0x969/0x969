@@ -10,7 +10,7 @@
 > DRLY
 ```
 
-<a href="#"><img align="left" src="https://i.imgur.com/DEjUZfV.jpeg" width="150"/>
+<a href="#"><img align="left" src="https://i.imgur.com/DEjUZfV.jpeg" width="165"/>
 
 
 ```lua
@@ -19,7 +19,7 @@
 OS: Windows & Ubuntu
 Shell: CLIs
 Location: Elgin, UK
-Languages: Go, TypeScript/JavaScript, C++ and Kotlin
+Languages: Go, TypeScript, JavaScript, C++ & Kotlin
 Hobbies: Programming & Gaming
 ```
 
