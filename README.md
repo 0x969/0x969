@@ -7,19 +7,19 @@
 <br><br><br>
 
 ```zsh
-> neofetch
+> DRLY
 ```
 
-<a href="#"><img align="left" src="https://i.imgur.com/tz3k8Tq.jpeg" width="167"/>
+<a href="#"><img align="left" src="https://i.imgur.com/DEjUZfV.jpeg" width="150"/>
 
 
 ```lua
 0x969@GitHub
 ▔▔▔▔▔▔▔▔▔▔
 OS: Windows & Ubuntu
-Shell: Windows Terminal
+Shell: CLIs
 Location: Elgin, UK
-Languages: Go & TypeScript
+Languages: Go, TypeScript/JavaScript, C++ and Kotlin
 Hobbies: Programming & Gaming
 ```
 
